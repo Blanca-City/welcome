@@ -69,6 +69,15 @@
       zalo: 'https://zalo.me/0399399545',
       avatar: "images/le-hien.jpg",
       footer: 'Lê Thị Hiền - Trưởng phòng kinh doanh Blanca City',
+    },
+    "cong-thuong": {
+      name: "Huỳnh Công Thương",
+      role: "Chuyên viên kinh doanh Dự án Blanca City - Vũng Tàu by Sun Group",
+      phone: "0335454861",
+      phoneDisplay: "0335 454 861",
+      zalo: 'https://zalo.me/0335454861',
+      avatar: "images/cong-thuong.jpg",
+      footer: 'Huỳnh Công Thương - Chuyên viên kinh doanh Dự án Blanca City - Vũng Tàu by Sun Group',
     }
 
     // ── THÊM THÀNH VIÊN MỚI Ở ĐÂY ───────────────────────────────
