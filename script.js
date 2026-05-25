@@ -61,6 +61,15 @@
       avatar: "images/thien-khiem.jpg",
       footer: 'Trần Thiện Khiêm - PGĐ Kinh Doanh D.A Blanca City - Vũng Tàu',
     },
+    "thien-nhan-land": {
+      name: "Trần Thiện Khiêm",
+      role: "PGĐ Kinh Doanh D.A Blanca City - Vũng Tàu by Sun Group",
+      phone: "0932787278",
+      phoneDisplay: "0932 78 72 78",
+      zalo: 'https://zalo.me/0932787278',
+      avatar: "images/thien-khiem.jpg",
+      footer: 'Trần Thiện Khiêm - PGĐ Kinh Doanh D.A Blanca City - Vũng Tàu',
+    },
     "le-hien": {
       name: "Lê Thị Hiền",
       role: "Trưởng phòng kinh doanh · Blanca City Vũng Tàu",
