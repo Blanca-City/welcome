@@ -46,9 +46,9 @@
     "tu-anh": {
       name: "Nguyễn Khoa Tú Anh",
       role: "Trưởng phòng kinh doanh · Blanca City Vũng Tàu",
-      phone: "0901107776",
-      phoneDisplay: "090 110 7776",
-      zalo: 'https://zalo.me/0901107776',
+      phone: "0933028808",
+      phoneDisplay: "093 302 8808",
+      zalo: 'https://zalo.me/0933028808',
       avatar: "images/tu-anh.jpg",
       footer: 'Nguyễn Khoa Tú Anh - Trưởng phòng kinh doanh Blanca City',
     },
